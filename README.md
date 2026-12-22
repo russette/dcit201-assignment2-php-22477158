@@ -218,4 +218,4 @@ The test attempts to instantiate `ReportExporter` directly and catches PHP's err
 
 ## AI-Use Statement
 
-I used ChatGPT as an AI support tool to help interpret the assignment requirements, explain PHP object-oriented programming concepts, but wrote the codes myself after further explanation and researches.
+I used ChatGPT as an AI support tool to help interpret the assignment requirements and explain PHP object-oriented programming concepts. However, I wrote the code myself after receiving further explanations and conducting additional research.
